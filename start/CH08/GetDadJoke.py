@@ -1,11 +1,16 @@
 import requests
 
-url = "https://icanhazdadjoke.com/j/R7UfaahVfFd"
+def dadJoke():
+    url = "https://icanhazdadjoke.com/j/R7UfaahVfFd"
 
-headers = {"Accept": "application/json"}
+    headers = {"Accept": "application/json"}
 
-response = requests.get(url, headers=headers)
+    response = requests.get(url, headers=headers)
 
-joke = response.json()
+    joke = response.json()
 
-print(f"\n{joke['joke']}\n")
+    return joke
+
+
+if __name__ == "__main__":
+    print(f"\n{dadJoke()['joke']}\n")
