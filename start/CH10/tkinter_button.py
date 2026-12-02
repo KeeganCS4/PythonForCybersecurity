@@ -3,21 +3,12 @@
 # Create by Keegan 11/30
 
 # Import tkinter
-import os, sys, tkinter
+import tkinter
 from tkinter import messagebox
 
-# get parent path so i can import from CH08
-parent_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
-sys.path.append(parent_dir)
-
-# import dadJoke
-from CH08.GetDadJoke import dadJoke
-
 def button_clicked():
-    # tkinter.Label(root, text = "Button Clicked", font = ("Arial Bold", 15)).pack()
-    joke = dadJoke()
-    # messagebox
-    messagebox.showinfo("Dad Joke!", joke['joke'])
+    btn_click = tkinter.Label(root, text = "Button Pressed", font = ("New Times Roman", 15), fg = 'red')
+    btn_click.pack()
 
 # Create the GUI main window
 root = tkinter.Tk()
